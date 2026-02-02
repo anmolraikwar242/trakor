@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+  --color-white: #FFFFFF;
+  --color-blue-gray-600: #475569;
+  --color-blue-gray-700: #334155;
+  --color-blue-gray-300: #CBD5E1;
+  --color-blue-gray-200: #E2E8F0;
+  --color-blue-gray-900: #0F172A;
+  --color-indigo-400: #818CF8;
+  --color-indigo-500: #6366F1;
+  --color-indigo-600: #4F46E5;
+  --color-indigo-900: #0F172A;
+
+--font-roboto:"Roboto", sans-serif;
+}
