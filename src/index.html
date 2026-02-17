@@ -6,39 +6,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./output.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <title>trakor</title>
 </head>
 
 <body>
-    <header class="bg-indigo-900 px-[80px] flex  items-center justify-between">
+    <header
+        class="bg-indigo-900  relative flex items-center max-md:justify-between gap-4 md:px-[30px] lg:px-[80px] px-0 py-5 md:py-0">
         <div class="logo w-25 p-4 ">
             <img src="./image/trakor.svg" alt="logo">
         </div>
-        <nav class="menu">
-            <ul class="text-white flex gap-5">
-                <li>Product</li>
-                <li>Solutions</li>
-                <li>Documentation</li>
-                <li>Pricing</li>
-            </ul>
-        </nav>
-        <div class="login  flex gap-4">
-            <button class="text-white">Log in</button>
-            <button class="bg-blue-gray-700 text-white p-2 rounded">Request more info</button>
+        <button class="md:hidden block relative z-10 p-3 bg-blue-gray-700 rounded-xl mr-4" id="btn">
+            <i class="fa-solid fa-bars text-white"></i>
+        </button>
+        <div id="figure"
+            class="figure absolute top-0 -left-[100%] opacity-0 md:static md:opacity-100 xl:max-w-[60%] md:max-w-[700px] ml-auto w-full flex justify-between items-center">
+            <nav
+                class="menu md:static md:w-auto w-full md:h-auto md:p-0 p-5 md:bg-transparent bg-blue-gray-700 md:-left-[100%]">
+                <ul class="text-white flex gap-5 md:flex-row flex-col">
+                    <li>Product</li>
+                    <li>Solutions</li>
+                    <li>Documentation</li>
+                    <li>Pricing</li>
+                </ul>
+            </nav>
+            <div class="login md:flex gap-4 hidden">
+                <button class="text-white">Log in</button>
+                <button class="bg-blue-gray-700 text-white p-2 rounded">Request more info</button>
+            </div>
         </div>
     </header>
-    <section class="banner bg-indigo-900 p-[80px]">
+    <section class="banner bg-indigo-900 md:p-[80px] max-md:p-[20px]">
         <div class=" flex flex-col items-center">
             <p class="text-indigo-400 mb-2">Team Progress Tracking Tool</p>
-            <h1 class="text-5xl mb-5 font-bold text-white ">Track your team progress</h1>
+            <h1 class="text-5xl mb-5 font-bold text-white max-md:text-2xl">Track your team progress</h1>
             <p class="text-blue-gray-300 max-w-[600px] text-center mb-5 ">Ut posuere felis arcu tellus tempus in in
                 ultricies. Gravida id nibh ornare
                 viverra.
                 Ultrices faucibus neque velit risus ac id lorem.</p>
-            <div class="w-full flex gap-5 justify-center">
-                <button class="bg-indigo-600 text-white p-2 py-3 rounded-2xl max-w-[230px] w-full">Start for
+            <div class="w-full flex gap-5 justify-center max-md:flex-col">
+                <button class="bg-indigo-600 text-white p-2 py-3 rounded-2xl max-w-[230px] w-full max-md:mx-auto">Start
+                    for
                     free</button>
-                <button class="bg-blue-gray-700 text-white p-2 py-3 rounded-2xl max-w-[230px] w-full">Request more
+                <button
+                    class="bg-blue-gray-700 text-white p-2 py-3 rounded-2xl max-w-[230px] w-full max-md:mx-auto">Request
+                    more
                     info</button>
             </div>
             <div class="shape bg-indigo-900 mt-20 max-w-[285px] w-full">
@@ -46,13 +58,15 @@
             </div>
         </div>
     </section>
-    <section class="leading_companies bg-indigo-900 py-20">
+    <section class="leading_companies bg-indigo-900 py-20 max-md:py-[20px] max-md:px-[20px] max-md:pt-[40px] ">
         <div class="text-centre">
-            <h2 class="text-white font-bold text-xl font-roboto text-center">Trusted by teams from leading companies
+            <h2 class="text-white font-bold text-xl font-roboto text-center max-md:text-[15px]">Trusted by teams from
+                leading companies
             </h2>
         </div>
-        <div class="company m-20">
-            <ul class="flex justify-center gap-20">
+        <div class="company m-20 max-md:m-0 max-md:mt-12">
+            <ul
+                class="grid grid-cols-5 gap-20 max-md:grid-cols-2 max-md:place-items-center max-md:gap-5 max-md:justify-items-center">
                 <li><img src="./image/smart-finder.svg" alt="smart finder"></li>
                 <li><img src="./image/zommer.svg" alt="first"></li>
                 <li><img src="./image/shell.svg" alt="first"></li>
@@ -61,17 +75,19 @@
             </ul>
         </div>
     </section>
-    <section class="projects bg-indigo-900 py-20">
-        <div class="heading-block text-center">
-            <h2 class="text-white font-bold text-5xl">Your team. Your projects. <br><span
-                    class="text-indigo-400 mt-5 block">Always together.</span></h2>
+    <section class="projects bg-indigo-900 py-20 max-md:px-[20px] max-md:py-[40px]">
+        <div class="heading-block text-center max-md:mb-[100px]">
+            <h2 class="text-white font-bold text-5xl max-md:text-2xl">Your team. Your projects. <br><span
+                    class="text-indigo-400 mt-5 block max-md:mt-2">Always together.</span></h2>
             <p class="text-white mt-12">Malesuada ut aliquam at ac est nisi, interdum etiam dignissim.</p>
         </div>
-        <div class="grid grid-cols-2 px-20 mt-40">
-            <div class="content ">
-                <h2 class="text-white font-bold text-5xl">Bigger team.<br><span class="text-indigo-400 mt-5 block">More
+        <div class="grid grid-cols-2 px-20 mt-40 max-md:grid-cols-1 max-md:mt-[20px] max-md:px-[20px]">
+            <div class="content max-md:mb-8 max-md:text-center">
+                <h2 class="text-white font-bold text-5xl max-md:text-2xl">Bigger team.<br><span
+                        class="text-indigo-400 mt-5 block max-md:mt-2">More
                         time.</span></h2>
-                <p class="text-white mt-12  w-full max-w-[600px]">Quam quis orci turpis vulputate platea. Urna ipsum
+                <p class="text-white mt-12 w-full max-w-[600px] max-md:mt-8">Quam quis orci turpis vulputate platea.
+                    Urna ipsum
                     suscipit nullam ipsum nam leo fringilla eget lorem. Sit vestibulum phasellus integer et et diam
                     malesuada. Sed tortor orci mauris proin ac. Venenatis euismod mauris quis sit purus nisi. Sed quis
                     eget augue ut aliquam sed.</p>
@@ -81,36 +97,38 @@
             </div>
         </div>
     </section>
-    <section class="desktop bg-indigo-600 p-20 h-[550px]">
-        <h2 class="text-white font-bold text-5xl text-center">Diam quam tortor eget id. <br>Aliquet lacus
+    <section class="desktop bg-indigo-600 p-20 h-[550px] max-md:p-[20px] max-md:h-[230px] max-md:pt-[40px] ">
+        <h2 class="text-white font-bold text-5xl text-center max-md:text-2xl ">Diam quam tortor eget id. <br>Aliquet
+            lacus
             volutpat tristique sed diam.</h2>
     </section>
-    <section class="bg-indigo-900 ">
-        <div class="max-w-[1280px] w-full mx-auto relative -top-80">
+    <section class="bg-indigo-900">
+        <div class="max-w-[1280px] w-full mx-auto relative -top-80 max-md:-top-15 max-md:w-[80%]">
             <img class="w-full" src="./image/template.png" alt="desktop">
         </div>
-        <div class="tools -mt-80">
-            <div class="grid grid-cols-2 px-20 mt-40">
-                <div class=" text-right w-full max-w-[600px]"><img class="inline-block" src="./image/tool-img.png"
-                        alt="collage2">
+        <div class="tools -mt-80 max-md:-mt-40">
+            <div class="grid grid-cols-2 px-20 mt-40 max-md:grid-cols-1 max-md:px-[20px] ">
+                <div class=" text-right w-full max-w-[600px] max-md:order-2"><img class="inline-block"
+                        src="./image/tool-img.png" alt="collage2">
                 </div>
-                <div class="content ">
-                    <h2 class="text-white font-bold text-5xl">Powerful tools.<br><span
-                            class="text-indigo-400 mt-5 block">More control.</span></h2>
-                    <p class="text-blue-gray-300 mt-12 mb-9 w-full max-w-[600px]">Scelerisque auctor dolor diam tortor,
+                <div class="content max-md:order-1 max-md:mb-8">
+                    <h2 class="text-white font-bold text-5xl max-md:text-2xl">Powerful tools.<br><span
+                            class="text-indigo-400 mt-5 block max-md:mt-2">More control.</span></h2>
+                    <p class="text-blue-gray-300 mt-12 mb-9 w-full max-w-[600px] max-md:mt-8">Scelerisque auctor dolor
+                        diam tortor,
                         fames
                         faucibus
                         non interdum nunc. Ultrices nibh sapien elit gravida ac, rutrum molestie adipiscing lacinia.</p>
                     <ul class="text-white ">
-                        <li><span class="text-indigo-400 inline-block mr-2">
+                        <li class="flex"><span class="text-indigo-400 inline-block mr-2">
                                 &#10003;
-                            </span>Interdum volutpat turpis malesuada ac turpis.</li>
-                        <li><span class="text-indigo-400 inline-block mr-2">
+                            </span><span>Interdum volutpat turpis malesuada ac turpis.</span></li>
+                        <li class="flex"><span class="text-indigo-400 inline-block mr-2">
                                 &#10003;
-                            </span>Tortor ipsum pretium quis nunc.</li>
-                        <li><span class="text-indigo-400 inline-block mr-2">
+                            </span><span>Tortor ipsum pretium quis nunc.</span></li>
+                        <li class="flex"><span class="text-indigo-400 inline-block mr-2">
                                 &#10003;
-                            </span>Vitae odio a id purus in.</li>
+                            </span><span>Vitae odio a id purus in.</span></li>
                     </ul>
                     <button class="bg-indigo-600 text-white w-[180px] p-3 mt-4 rounded-2xl">Start for free</button>
                 </div>
@@ -118,24 +136,25 @@
 
         </div>
         <div class="management">
-            <div class="grid grid-cols-2 px-20 mt-40">
-                <div class="content ">
-                    <h2 class="text-white font-bold text-5xl">Team management.<br><span
-                            class="text-indigo-400 mt-5 block">Effortless syncronization.</span></h2>
-                    <p class="text-blue-gray-300 mt-12 mb-9 w-full max-w-[600px]">Massa nunc nisi fames adipiscing
+            <div class="grid grid-cols-2 px-20 mt-40 max-md:grid-cols-1 max-md:px-[20px] max-md:mt-[40px]">
+                <div class="content max-md:mb-8">
+                    <h2 class="text-white font-bold text-5xl max-md:text-2xl">Team management.<br><span
+                            class="text-indigo-400 mt-5 block max-md:mt-2">Effortless syncronization.</span></h2>
+                    <p class="text-blue-gray-300 mt-12 mb-9 w-full max-w-[600px] max-md:mt-8">Massa nunc nisi fames
+                        adipiscing
                         scelerisque placerat et sagittis cursus. Mi commodo id maecenas amet, elementum a, in.</p>
-                    <ul class="text-white ">
-                        <li><span class="text-indigo-400 inline-block mr-2">
+                    <ul class="text-white max-md:">
+                        <li class="flex"><span class="text-indigo-400 inline-block mr-2">
                                 &#10003;
-                            </span>Est et in pharetra magna adipiscing ornare aliquam.li>
-                        <li><span class="text-indigo-400 inline-block mr-2">
+                            </span><span>Est et in pharetra magna adipiscing ornare aliquam.</span></li>
+                        <li class="flex"><span class="text-indigo-400 inline-block mr-2">
                                 &#10003;
-                            </span>Tellus arcu sed consequat ac velit ut eu blandit.</li>
-                        <li><span class="text-indigo-400 inline-block mr-2">
+                            </span><span>Tellus arcu sed consequat ac velit ut eu blandit.</span></li>
+                        <li class="flex"><span class="text-indigo-400 inline-block mr-2">
                                 &#10003;
-                            </span>Ullamcorper ornare in et egestas dolor orci.</li>
+                            </span><span>Ullamcorper ornare in et egestas dolor orci.</span></li>
                     </ul>
-                    <button class="bg-indigo-600 text-white w-[180px] p-3 mt-4 rounded-2xl">Start for free</button>
+                    <button class="bg-indigo-600 text-white w-[180px] p-3 mt-4 rounded-2xl ">Start for free</button>
                 </div>
                 <div class=" text-right ml-auto w-full max-w-[600px]">
                     <img class="inline-block" src="./image/management.png" alt="collage3">
@@ -143,11 +162,12 @@
             </div>
 
         </div>
-        <div class="statics py-20">
+        <div class="statics py-20 max-md:px-[20px]">
             <div
-                class="grid grid-cols-2 max-w-[1280px] w-full mx-auto border-blue-gray-600 border rounded-2xl p-[64px]">
+                class="grid grid-cols-2 max-w-[1280px] w-full mx-auto border-blue-gray-600 border rounded-2xl p-[64px] max-md:grid-cols-1 max-md:p-[20px]">
                 <div class="left ">
-                    <h2 class="text-white font-bold text-3xl mb-8 ">Ultrices risus, sagittis, ullamcorper gravida
+                    <h2 class="text-white font-bold text-3xl mb-8 max-md:text-[18px]">Ultrices risus, sagittis,
+                        ullamcorper gravida
                         aliquam auctor.</h2>
                     <p class="text-blue-gray-300 mb-4">Risus sit suscipit et nibh. Morbi pretium volutpat eget habitasse
                         habitant elementum dignissim arcu mauris. Ullamcorper euismod id commodo mi nec. Sit egestas
@@ -162,8 +182,9 @@
         </div>
     </section>
     <section class="work">
-        <div class="bg-blue-gray-800 pl-20  pt-20 grid grid-cols-2">
-            <div class="left pt-15">
+        <div
+            class="bg-blue-gray-800 pl-20 pt-20 grid grid-cols-2 max-md:grid-cols-1 max-md:px-[20px] max-md:pt-[40px] max-md:pb-0">
+            <div class="left pt-15 max-md:pt-0 max-md:mb-8">
                 <h2 class="text-white font-bold text-3xl mb-4">Control the flow. <br><span
                         class="text-indigo-400 mt-4 block">Work faster.</span></h2>
                 <p class="text-blue-gray-300 mb-4 max-w-[600px] w-full">Risus sit suscipit et nibh. Morbi pretium
@@ -178,14 +199,14 @@
         </div>
     </section>
     <section class="bg-indigo-900">
-        <div class="text-center p-20">
-            <h2 class="text-white font-bold text-5xl">Our partners. Our Friends.<br><span
-                    class="text-indigo-400 mt-5 block">They love us.</span></h2>
-            <p class="text-white mt-12 mb-8">Sem malesuada sed lectus id nunc mattis est eget tincidunt.</p>
+        <div class="text-center p-20 max-sm:px-[20px] max-sm:py-[30px]">
+            <h2 class="text-white font-bold text-5xl max-sm:text-2xl">Our partners. Our Friends.<br><span
+                    class="text-indigo-400 mt-5 block max-sm:mt-2">They love us.</span></h2>
+            <p class="text-white mt-12 mb-8 max-sm:mt-8">Sem malesuada sed lectus id nunc mattis est eget tincidunt.</p>
         </div>
         <div class="">
             <!-- Slider main container -->
-            <div class="swiper h-[480px] max-w-[1280px] w-full mx-auto">
+            <div class="swiper h-[480px] max-w-[1280px] w-full mx-auto max-sm:max-w-[80%]">
                 <!-- Additional required wrapper -->
                 <div class="swiper-wrapper">
                     <!-- Slides -->
@@ -194,7 +215,8 @@
                             <div class="max-w-[135px] w-full mb-10">
                                 <img class="w-full" src="./image/zommer.svg" alt="zoomerr">
                             </div>
-                            <p class="max-w-[320px] w-full text-white">Non risus viverra enim, quis. Eget vitae arcu
+                            <p class="max-w-[320px] max-sm:max-w-full w-full text-white">Non risus viverra enim, quis.
+                                Eget vitae arcu
                                 vivamus sit
                                 tellus, viverra turpis lorem. Varius a turpis urna id porttitor.Propriae volutpat
                                 dissentiet ea sit, nec at lorem inani tritani,
@@ -217,7 +239,8 @@
                             <div class="max-w-[135px] w-full mb-10">
                                 <img class="w-full" src="./image/zommer.svg" alt="zoomerr">
                             </div>
-                            <p class="max-w-[320px] w-full text-white">Non risus viverra enim, quis. Eget vitae arcu
+                            <p class="max-w-[320px] max-sm:max-w-full w-full text-white">Non risus viverra enim, quis.
+                                Eget vitae arcu
                                 vivamus sit
                                 tellus, viverra turpis lorem. Varius a turpis urna id porttitor.Propriae volutpat
                                 dissentiet ea sit, nec at lorem inani tritani,
@@ -240,7 +263,8 @@
                             <div class="max-w-[135px] w-full mb-10">
                                 <img class="w-full" src="./image/zommer.svg" alt="zoomerr">
                             </div>
-                            <p class="max-w-[320px] w-full text-white">Non risus viverra enim, quis. Eget vitae arcu
+                            <p class="max-w-[320px] max-sm:max-w-full w-full text-white">Non risus viverra enim, quis.
+                                Eget vitae arcu
                                 vivamus sit
                                 tellus, viverra turpis lorem. Varius a turpis urna id porttitor.Propriae volutpat
                                 dissentiet ea sit, nec at lorem inani tritani,
@@ -263,7 +287,8 @@
                             <div class="max-w-[135px] w-full mb-10">
                                 <img class="w-full" src="./image/zommer.svg" alt="zoomerr">
                             </div>
-                            <p class="max-w-[320px] w-full text-white">Non risus viverra enim, quis. Eget vitae arcu
+                            <p class="max-w-[320px] max-sm:max-w-full w-full text-white">Non risus viverra enim, quis.
+                                Eget vitae arcu
                                 vivamus sit
                                 tellus, viverra turpis lorem. Varius a turpis urna id porttitor.Propriae volutpat
                                 dissentiet ea sit, nec at lorem inani tritani,
@@ -286,7 +311,8 @@
                             <div class="max-w-[135px] w-full mb-10">
                                 <img class="w-full" src="./image/zommer.svg" alt="zoomerr">
                             </div>
-                            <p class="max-w-[320px] w-full text-white">Non risus viverra enim, quis. Eget vitae arcu
+                            <p class="max-w-[320px] max-sm:max-w-full w-full text-white">Non risus viverra enim, quis.
+                                Eget vitae arcu
                                 vivamus sit
                                 tellus, viverra turpis lorem. Varius a turpis urna id porttitor.Propriae volutpat
                                 dissentiet ea sit, nec at lorem inani tritani,
@@ -309,7 +335,8 @@
                             <div class="max-w-[135px] w-full mb-10">
                                 <img class="w-full" src="./image/zommer.svg" alt="zoomerr">
                             </div>
-                            <p class="max-w-[320px] w-full text-white">Non risus viverra enim, quis. Eget vitae arcu
+                            <p class="max-w-[320px] max-sm:max-w-full w-full text-white">Non risus viverra enim, quis.
+                                Eget vitae arcu
                                 vivamus sit
                                 tellus, viverra turpis lorem. Varius a turpis urna id porttitor.Propriae volutpat
                                 dissentiet ea sit, nec at lorem inani tritani,
@@ -332,7 +359,8 @@
                             <div class="max-w-[135px] w-full mb-10">
                                 <img class="w-full" src="./image/zommer.svg" alt="zoomerr">
                             </div>
-                            <p class="max-w-[320px] w-full text-white">Non risus viverra enim, quis. Eget vitae arcu
+                            <p class="max-w-[320px] max-sm:max-w-full w-full text-white">Non risus viverra enim, quis.
+                                Eget vitae arcu
                                 vivamus sit
                                 tellus, viverra turpis lorem. Varius a turpis urna id porttitor.Propriae volutpat
                                 dissentiet ea sit, nec at lorem inani tritani,
@@ -364,10 +392,10 @@
             </div>
         </div>
     </section>
-    <section class="team-projects bg-indigo-900 p-20 text-center">
-        <h2 class="text-white font-bold text-5xl">Your team. Your projects. <br><span
-                class="text-indigo-400 mt-5 block">Always together.</span></h2>
-        <p class="text-white mt-12 mb-8">Malesuada ut aliquam at ac est nisi, interdum etiam dignissim.</p>
+    <section class="team-projects bg-indigo-900 p-20 text-center max-sm:px-[20px] max-sm:py-[40px]">
+        <h2 class="text-white font-bold text-5xl max-sm:text-2xl">Your team. Your projects. <br><span
+                class="text-indigo-400 mt-5 block max-sm:mt-2">Always together.</span></h2>
+        <p class="text-white mt-12 mb-8 max-sm:mt-8">Malesuada ut aliquam at ac est nisi, interdum etiam dignissim.</p>
         <div class="w-full flex gap-5 justify-center">
             <button class="bg-indigo-600 text-white p-2 py-3 rounded-2xl max-w-[230px] w-full">Start for
                 free</button>
@@ -376,70 +404,77 @@
         </div>
 
     </section>
-    <footer class="bg-indigo-900 px-[80px]">
-        <div class="grid grid-cols-6 mb-15">
-            <ul class="">
-                <li class="text-white mb-4">Categories</li>
+    <footer class="bg-blue-gray-700 px-[80px] pt-12 max-md:flex-col max-md:px-[20px] max-md:pt-[40px]">
+        <div class="grid grid-cols-6 mb-15 max-md:grid-cols-1">
+            <ul class="max-md:mb-10">
+                <li class="text-white font-bold mb-4">Categories</li>
                 <li class="text-blue-gray-200 mb-4">User Interface</li>
                 <li class="text-blue-gray-200 mb-4">User Experience</li>
                 <li class="text-blue-gray-200 mb-4">Digital Media</li>
                 <li class="text-blue-gray-200">Lifestyle</li>
             </ul>
-            <ul class="">
-                <li class="text-white mb-4">Product</li>
+            <ul class="max-md:mb-10">
+                <li class="text-white font-bold mb-4">Product</li>
                 <li class="text-blue-gray-200 mb-4">Pricing</li>
                 <li class="text-blue-gray-200 mb-4">Overview</li>
                 <li class="text-blue-gray-200 mb-4">Browse</li>
                 <li class="text-blue-gray-200">Accessibility</li>
             </ul>
-            <ul>
-                <li class="text-white mb-4">Solutions</li>
+            <ul class="max-md:mb-10">
+                <li class="text-white font-bold mb-4">Solutions</li>
                 <li class="text-blue-gray-200 mb-4">Brainstorming</li>
                 <li class="text-blue-gray-200 mb-4">Ideation</li>
                 <li class="text-blue-gray-200 mb-4">Wireframing</li>
                 <li class="text-blue-gray-200">Research</li>
             </ul>
-            <ul>
-                <li class="text-white mb-4">Resources</li>
+            <ul class="max-md:mb-10">
+                <li class="text-white font-bold mb-4">Resources</li>
                 <li class="text-blue-gray-200 mb-4">Help Center</li>
                 <li class="text-blue-gray-200 mb-4">Blog</li>
                 <li class="text-blue-gray-200 mb-4">Tutorials</li>
                 <li class="text-blue-gray-200">FAQs</li>
             </ul>
-            <ul>
-                <li class="text-white mb-4">Support</li>
+            <ul class="max-md:mb-10">
+                <li class="text-white font-bold mb-4">Support</li>
                 <li class="text-blue-gray-200 mb-4">Contact Us</li>
                 <li class="text-blue-gray-200 mb-4">Developers</li>
                 <li class="text-blue-gray-200 mb-4">Documentation</li>
                 <li class="text-blue-gray-200">Integrations</li>
             </ul>
-            <ul>
-                <li class="text-white mb-4">Company</li>
+            <ul class="max-md:mb-10">
+                <li class="text-white font-bold mb-4">Company</li>
                 <li class="text-blue-gray-200 mb-4">About</li>
                 <li class="text-blue-gray-200 mb-4">Press</li>
                 <li class="text-blue-gray-200 mb-4">Events</li>
                 <li class="text-blue-gray-200">Request Demo</li>
             </ul>
         </div>
-        <div class="social-media-links flex  justify-between py-10 border-t-2 border-blue-gray-600">
-            <div class="left">
-                <ul class="flex gap-10">
-                    <li class="text-blue-gray-200">Trakor @ 2026</li>
+        <div class="social-media-links max-xl:flex-col flex justify-between py-10 border-t-2 border-blue-gray-600 max-md:flex-col">
+            <div class="left max-xl:flex max-xl:justify-center max-xl:mb-6">
+                <div class="trakor text-blue-gray-200 sm:hidden mb-4"> hia
+                    Trakor @ 2026
+                </div>
+                <ul class="flex gap-5">
+                    <li class="text-blue-gray-200 max-md:hidden">Trakor @ 2026</li>
                     <li class="text-blue-gray-200"><a href="#">Terms of Service</a></li>
                     <li class="text-blue-gray-200"><a href="#">Privacy Policy</a></li>
                     <li class="text-blue-gray-200"><a href="#">Manage Cookies</a></li>
                 </ul>
             </div>
-            <div class="right ">
-                <ul class="flex gap-10">
-                    <li><a href="#"><img src="./image/youtube.svg" alt="youtube link"></a></li>
+            <div class="right max-md:mt-6 max-xl:flex max-xl:justify-center max-md:flex-col max-md:justify-center max-md:flex max-md:items-center"> 
+                <ul class="flex gap-5 max-md:mb-2">
+                    <li><a href="#"><img src="./image/youtube.svg" alt="youtube"></a></li>
                     <li><a href="#"><img src="./image/facebook.svg" alt="facebook"></a></li>
                     <li><a href="#"><img src="./image/twitter.svg" alt="twitter"></a></li>
                     <li><a href="#"><img src="./image/instagram.svg" alt="instagram"></a></li>
                     <li><a href="#"><img src="./image/linkedin.svg" alt="linkedin"></a></li>
-                    <li><a href="#"><img src="./image/apple-store.svg" alt="apple store"></a></li>
-                    <li><a href="#"><img src="./image/play-store.svg" alt="play store"></a></li>
+                    <li class="max-md:hidden"><a href="#"><img src="./image/apple-store.svg" alt="apple store"></a></li>
+                    <li class="max-md:hidden"><a href="#"><img src="./image/play-store.svg" alt="play store"></a></li>
                 </ul>
+                <div class="md:hidden flex gap-2 mt-6">
+                    <a href="#"><img src="./image/apple-store.svg" alt="apple store"></a>
+                    <a href="#"><img src="./image/play-store.svg" alt="play store"></a>
+                </div>
             </div>
         </div>
     </footer>
@@ -453,8 +488,25 @@
                 nextEl: '.button-next',
                 prevEl: '.button-prev',
             },
+            breakpoints: {
+                320: {
+                    slidesPerView: 1,
+                },
+                768: {
+                    slidesPerView: 3,
+                }
+            },
         });
     </script>
-</body>
+    <script>
+        const box = document.getElementById("figure");
 
+        btn.onclick = () => {
+            box.classList.toggle("left-0");
+            box.classList.toggle("opacity-100");
+        };
+ 
+    </script>
+</body>
+ 
 </html>
